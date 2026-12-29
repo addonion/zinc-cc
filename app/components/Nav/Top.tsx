@@ -52,6 +52,7 @@ export function Top() {
                   { url: "/portfolio-intereri/", title: "Портфолио" },
                   { url: "/contacts/", title: "Контакты" },
                 ].map((item, index) => (
+                  // eslint-disable-next-line @next/next/no-html-link-for-pages -- Full navigation resets the mobile menu checkbox in the shared layout.
                   <a href={item.url} key={index} className="lg:text-white pr-6">
                     {item.title}
                   </a>
